@@ -3,7 +3,7 @@ import sys
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python main.py <command>")
+       # print("Usage: todo <add|list|done|remove> [args]")
         return
     print(f"Got command: {sys.argv[1]}")
 
